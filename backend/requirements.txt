@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+transformers
+torch
+nltk
+textstat
+joblib
+scikit-learn
+supabase
+python-dotenv
